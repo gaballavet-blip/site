@@ -62,11 +62,16 @@
   .links a:active,.links a:hover{background:#eef4f2}
   .branches{display:grid;gap:12px}
   .branch{
+    display:block;
     background:var(--card);
     border:1px solid var(--line);
     border-radius:10px;
     padding:14px 16px;
+    text-decoration:none;
+    color:inherit;
   }
+  a.branch:hover{border-color:#cfe0da;box-shadow:0 3px 12px rgba(0,0,0,.06)}
+  a.branch .go{color:var(--accent);font-size:.85rem;font-weight:600}
   .branch h3{margin:0 0 4px;font-size:1rem}
   .branch p{margin:0;color:var(--muted);font-size:.95rem}
   .tag{
@@ -92,7 +97,6 @@
     h1{font-size:1.9rem}
     .avatar{width:120px;height:120px}
     .branches{grid-template-columns:1fr 1fr}
-    .branches .branch:first-child{grid-column:1 / -1}
   }
 </style>
 </head>
@@ -138,6 +142,11 @@
   <section>
     <h2>الفروع</h2>
     <div class="branches">
+
+      <a class="branch" href="videos.html">
+        <h3>الفيديوهات<span class="go"> — افتح الصفحة</span></h3>
+        <p>محتوى تعليمي قصير من قنوات نسيج: باثولوجيا بيطرية وهستولوجيا وبحث علمي وتحاليل.</p>
+      </a>
 
       <div class="branch">
         <h3>صفحة الطلبة<span class="tag">قريبًا</span></h3>
