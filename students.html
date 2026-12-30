@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صفحة الطلبة — د. محمد محمود سالم</title>
+<meta name="description" content="صفحة طلبة د. محمد محمود سالم: جروبات المادة على تليجرام، المقررات والمحاضرات، المواعيد والجداول الرسمية، أسئلة شائعة، والتواصل.">
+<style>
+  :root{
+    --bg:#f7f7f5;
+    --card:#ffffff;
+    --ink:#1c1c1c;
+    --muted:#5f6469;
+    --line:#e2e2df;
+    --accent:#0f5c4d;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Segoe UI","Tahoma",Arial,sans-serif;
+    line-height:1.8;
+    font-size:17px;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 48px}
+  .back{
+    display:inline-block;
+    margin-bottom:16px;
+    color:var(--accent);
+    text-decoration:none;
+    font-size:.95rem;
+    border:1px solid var(--line);
+    background:var(--card);
+    border-radius:8px;
+    padding:6px 12px;
+  }
+  .back:hover{background:#eef4f2}
+  header{padding:6px 0 20px;border-bottom:1px solid var(--line)}
+  h1{margin:0 0 6px;font-size:1.55rem;line-height:1.4}
+  .sub{margin:0;color:var(--muted);font-size:1rem}
+  section{margin-top:28px}
+  h2{font-size:1.1rem;margin:0 0 12px;color:var(--accent)}
+  h3{font-size:1rem;margin:0 0 4px}
+  p{margin:0 0 10px}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:14px 16px;
+    margin-bottom:12px;
+  }
+  .card p:last-child{margin-bottom:0}
+  .card .meta{color:var(--muted);font-size:.9rem;margin:0 0 6px}
+
+  /* main entry: the two class groups */
+  .groups{display:grid;gap:12px}
+  .group{
+    display:block;
+    background:var(--accent);
+    color:#fff;
+    border-radius:12px;
+    padding:16px 18px;
+    text-decoration:none;
+    box-shadow:0 2px 10px rgba(15,92,77,.18);
+  }
+  .group .lvl{display:block;font-size:.85rem;opacity:.85}
+  .group .name{display:block;font-size:1.12rem;font-weight:700;margin:2px 0 2px}
+  .group .go{display:block;font-size:.9rem;opacity:.9}
+  .group.pending{
+    background:#fbfaf6;
+    color:#6b675c;
+    border:1px dashed #c9c6bb;
+    box-shadow:none;
+  }
+  .group.pending .name{font-weight:700;color:#4f4b3f}
+  .pending-note{
+    margin:10px 0 0;
+    font-size:.9rem;
+    color:#7a6f52;
+    background:#f0efe9;
+    border-radius:8px;
+    padding:8px 12px;
+  }
+
+  .tag{
+    display:inline-block;
+    margin-inline-start:8px;
+    padding:1px 8px;
+    border-radius:20px;
+    background:#f0efe9;
+    color:#7a6f52;
+    font-size:.75rem;
+    vertical-align:middle;
+    font-weight:600;
+  }
+  .todo{
+    border:1px dashed #c9c6bb;
+    background:#fbfaf6;
+    color:#6b675c;
+    border-radius:10px;
+    padding:12px 14px;
+    font-size:.92rem;
+    margin-bottom:12px;
+  }
+  .todo strong{color:#5c5847}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .chips a{
+    display:inline-block;
+    padding:6px 11px;
+    border:1px solid var(--line);
+    border-radius:20px;
+    background:#f6f8f7;
+    color:var(--accent);
+    text-decoration:none;
+    font-size:.88rem;
+  }
+  .chips a:active,.chips a:hover{background:#eef4f2}
+  ul.links-list{list-style:none;margin:0;padding:0}
+  ul.links-list li{margin-bottom:10px}
+  ul.links-list a{color:var(--accent);text-decoration:none;border-bottom:1px dotted #b9cfc8}
+  ul.links-list a:hover{border-bottom-style:solid}
+  ul.links-list span{display:block;color:var(--muted);font-size:.88rem}
+  details{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:12px 16px;
+    margin-bottom:10px;
+  }
+  details summary{
+    cursor:pointer;
+    font-weight:600;
+    font-size:.98rem;
+    list-style:none;
+  }
+  details summary::-webkit-details-marker{display:none}
+  details summary::before{
+    content:"+";
+    color:var(--accent);
+    margin-inline-end:8px;
+    font-weight:700;
+  }
+  details[open] summary::before{content:"−"}
+  details p{margin:10px 0 0;color:var(--muted);font-size:.95rem}
+  .contact{display:flex;flex-wrap:wrap;gap:10px}
+  .contact a{
+    display:inline-block;
+    padding:9px 14px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:var(--card);
+    color:var(--accent);
+    text-decoration:none;
+    font-size:.95rem;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+  footer{
+    margin-top:40px;
+    padding-top:16px;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:.85rem;
+  }
+  @media (min-width:640px){
+    .wrap{padding:36px 24px 60px}
+    h1{font-size:1.9rem}
+    .groups{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="index.html">← الرئيسية</a>
+
+  <header>
+    <h1>صفحة الطلبة</h1>
+    <p class="sub">كل مقررات الباثولوجيا في مكان واحد: جروب المادة على تليجرام، المحاضرات، الجداول والمواعيد الرسمية، وأسئلة متكررة.</p>
+  </header>
+
+  <section>
+    <h2>جروب المادة على تليجرام</h2>
+    <p>الإعلانات والمواعيد وأسئلة المادة بتتناقش في جروب المستوى. اختار مستواك:</p>
+    <div class="groups">
+      <a class="group pending" href="#">
+        <span class="lvl">المستوى الثالث</span>
+        <span class="name">جروب تالتة باثو</span>
+        <span class="go">اللينك هيتضاف — قريبًا</span>
+      </a>
+      <a class="group pending" href="#">
+        <span class="lvl">المستوى الرابع</span>
+        <span class="name">جروب رابعة باثو</span>
+        <span class="go">اللينك هيتضاف — قريبًا</span>
+      </a>
+    </div>
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> لينكات دعوة الجروبين (تالتة ورابعة) على تليجرام — لحد ما توصل، الزرين دول مش شغالين.
+    </div>
+  </section>
+
+  <section>
+    <h2>إعلانات</h2>
+    <div class="card">
+      <p>مفيش إعلان جديد منشور دلوقتي. الإعلانات اليومية بتنزل في جروب المستوى، والرسمي منها (نتائج وجداول) بيتعلن على موقع الكلية.</p>
+    </div>
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> مكان الإعلانات الدورية على الصفحة — محتاج المحتوى من د. محمد (إعلان لكل مادة، أو مواعيد إضافية).
+    </div>
+  </section>
+
+  <section>
+    <h2>المقررات والمحاضرات</h2>
+
+    <h3>البكالوريوس</h3>
+
+    <div class="card">
+      <p class="meta">المستوى الثالث — PAT-313</p>
+      <h3>الباثولوجيا العامة</h3>
+      <p>أساسيات علم الأمراض: الالتهاب والشفاء، اضطرابات الدورة الدموية، النخر والموت الخلوي، والتغيرات بعد الوفاة.</p>
+      <div class="chips">
+        <a href="videos.html#p-gen">فيديوهات الباثولوجيا العامة</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="meta">المستوى الرابع — 405A</p>
+      <h3>باثولوجيا الأجهزة</h3>
+      <p>أمراض الأجهزة: التنفسي، الهضمي، القلب والأوعية، والكلى والمسالك البولية.</p>
+      <div class="chips">
+        <a href="videos.html#p-resp">الجهاز التنفسي</a>
+        <a href="videos.html#p-gi">الجهاز الهضمي</a>
+        <a href="videos.html#p-cv">القلب والأوعية</a>
+        <a href="videos.html#p-urinary">الكلى والمسالك</a>
+      </div>
+    </div>
+
+    <h3 style="margin-top:22px">الدراسات العليا</h3>
+
+    <div class="card">
+      <p class="meta">دبلوم — 6066</p>
+      <h3>الالتهاب واضطرابات الدورة الدموية</h3>
+      <p>آليات الالتهاب وأنواعه، والشفاء، واضطرابات الدورة الدموية وما ينتج عنها من تغيرات نسيجية.</p>
+      <div class="chips">
+        <a href="videos.html#p-gen">فيديوهات ذات صلة</a>
+        <a href="videos.html#p-cv">القلب والأوعية</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="meta">ماجستير — 7053</p>
+      <h3>باثولوجيا الجهاز الهضمي والتنفسي</h3>
+      <p>الأمراض الباثولوجية في الجهاز الهضمي والجهاز التنفسي، والتشخيص الوصفي والتفريقي.</p>
+      <div class="chips">
+        <a href="videos.html#p-gi">الجهاز الهضمي</a>
+        <a href="videos.html#p-resp">الجهاز التنفسي</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="meta">ماجستير — 7054</p>
+      <h3>باثولوجيا الجهاز البولي والتناسلي</h3>
+      <p>أمراض الكلى والمسالك البولية والجهاز التناسلي، مع التركيز على الصورة النسيجية والتشخيص.</p>
+      <div class="chips">
+        <a href="videos.html#p-urinary">الكلى والمسالك والتناسلي</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="meta">دكتوراه — 8131</p>
+      <h3>الأمراض المعدية في حيوانات المزرعة</h3>
+      <p>التغيرات الباثولوجية للأمراض المعدية في حيوانات المزرعة، وربطها بالفحص العياني والمجهري.</p>
+      <div class="chips">
+        <a href="videos.html#p-large">الحيوانات الكبيرة</a>
+        <a href="videos.html#p-inf">الأمراض المعدية</a>
+      </div>
+    </div>
+
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> شرائح أو ملفات المحاضرات (PDF/PPT) لكل مقرر — لو عايزها تتحمّل من الصفحة، ابعتها وأنا أرفعها وأحط روابطها هنا.
+    </div>
+  </section>
+
+  <section>
+    <h2>المواعيد والجداول</h2>
+    <p>مواعيد الامتحانات والجداول الدراسية وأرقام الجلوس بتصدر رسميًا من الكلية، والروابط دي بتوصلك لصفحتها مباشرة:</p>
+    <ul class="links-list">
+      <li>
+        <a href="https://fvtm.bu.edu.eg/students/exam-schedules" rel="noopener">جداول الامتحانات — البكالوريوس</a>
+        <span>موقع الكلية، صفحة الطلاب</span>
+      </li>
+      <li>
+        <a href="https://fvtm.bu.edu.eg/graduate-studies/post-graduate-exam-tables" rel="noopener">جداول امتحانات الدراسات العليا</a>
+        <span>موقع الكلية، الدراسات العليا</span>
+      </li>
+      <li>
+        <a href="https://fvtm.bu.edu.eg/students/study-schedules" rel="noopener">الجداول الدراسية</a>
+        <span>موقع الكلية، صفحة الطلاب</span>
+      </li>
+      <li>
+        <a href="https://fvtm.bu.edu.eg/students/seating-numbers" rel="noopener">أرقام الجلوس وأماكن اللجان</a>
+        <span>موقع الكلية، صفحة الطلاب</span>
+      </li>
+      <li>
+        <a href="https://fvtm.bu.edu.eg/students/exams-results" rel="noopener">نتائج الامتحانات</a>
+        <span>موقع الكلية، صفحة الطلاب</span>
+      </li>
+      <li>
+        <a href="https://fvtm.bu.edu.eg/students/students-programs-and-courses" rel="noopener">البرامج والمقررات الدراسية</a>
+        <span>موقع الكلية، صفحة الطلاب</span>
+      </li>
+    </ul>
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> مواعيد الامتحانات العملية والكنترول اللي تخص طلبة المواد دي، ومواعيد المحاضرات والسكاشن — محتاج الجدول من القسم.
+    </div>
+  </section>
+
+  <section>
+    <h2>أسئلة متكررة</h2>
+
+    <details>
+      <summary>إزاي أتواصل مع د. محمد؟</summary>
+      <p>أسئلة المادة والمواعيد بتنزل في جروب المستوى على تليجرام. ولو محتاج تكلمه مباشرة، الإيميل الجامعي هو الأسرع: <span dir="ltr">mohamed.gaballah@fvtm.bu.edu.eg</span></p>
+    </details>
+
+    <details>
+      <summary>فين محاضرات المقرر؟</summary>
+      <p>الفيديوهات القصيرة مرتبة بالموضوع على <a href="videos.html">صفحة الفيديوهات</a>، وفي كل مقرر فوق روابط للموضوعات اللي تخصه.</p>
+    </details>
+
+    <details>
+      <summary>إمتى تعلن نتيجة المادة؟</summary>
+      <p>النتائج بتعلن رسميًا على موقع الكلية، وصفحة «نتائج الامتحانات» في قسم المواعيد بتوصلك لها. مفيش نتائج فردية بتُنشر على الصفحة دي ولا في الجروب.</p>
+    </details>
+
+    <details>
+      <summary>أقدر أسأل عن درجتي أو أراجع ورقة الإجابة؟</summary>
+      <p>ده بيتم عن طريق شؤون الطلاب والكنترول بالإجراءات الرسمية، مش عن طريق الصفحة أو الجروب.</p>
+    </details>
+
+    <details>
+      <summary>عايز أشتغل بحث أو مشروع تخرج في الباثولوجيا؟</summary>
+      <p>ابعت إيميل قصير فيه اسمك، المستوى أو البرنامج، وفكرة الموضوع في سطرين. الرد بياخد وقت أطول في فترات الامتحانات.</p>
+    </details>
+
+    <details>
+      <summary>إيه المصادر الأساسية للمذاكرة؟</summary>
+      <p>شرائح المحاضرات هي الأساس، ومعاها الفيديوهات القصيرة لكل موضوع. لو فيه كتاب أو مذكرة معتمدة للمقرر هتتضاف هنا.</p>
+    </details>
+
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> أوقات المكتب ومكانه، والكتاب أو المذكرة المعتمدة لكل مقرر — محتاج القيم من د. محمد.
+    </div>
+  </section>
+
+  <section>
+    <h2>للتواصل</h2>
+    <div class="contact">
+      <a href="mailto:mohamed.gaballah@fvtm.bu.edu.eg" dir="ltr">mohamed.gaballah@fvtm.bu.edu.eg</a>
+      <a href="mailto:gaballavet@gmail.com" dir="ltr">gaballavet@gmail.com</a>
+      <a href="https://www.bu.edu.eg/staff/mohamedgaballah1" rel="noopener">الصفحة الجامعية</a>
+    </div>
+    <div class="todo">
+      <strong>قيد الاستكمال:</strong> مواعيد المكتب الأسبوعية (يوم وساعة ومكان) — تتضاف هنا وفي الأسئلة الشائعة.
+    </div>
+  </section>
+
+  <footer>
+    محمد م. س. جاب الله — كلية الطب البيطري، جامعة بنها.
+  </footer>
+
+</div>
+</body>
+</html>
