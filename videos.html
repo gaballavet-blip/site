@@ -127,10 +127,6 @@
   .secnav a:hover{background:#eef4f2}
   .secnav a b{font-weight:600;color:var(--muted);font-size:.76rem;margin-inline-start:5px}
   h3.topic{
-    display:flex;
-    align-items:baseline;
-    gap:8px;
-    flex-wrap:wrap;
     font-size:1rem;
     margin:24px 0 10px;
     padding-top:14px;
@@ -138,8 +134,8 @@
     scroll-margin-top:16px;
   }
   h3.topic.first{border-top:0;padding-top:0;margin-top:18px}
-  h3.topic .ten{font-size:.82rem;color:var(--muted);font-weight:400;direction:ltr}
-  h3.topic .tcount{font-size:.76rem;color:var(--muted);font-weight:400}
+  h3.topic .ten{font-size:.82rem;color:var(--muted);font-weight:400;unicode-bidi:isolate}
+  h3.topic .tcount{font-size:.76rem;color:var(--muted);font-weight:400;white-space:nowrap}
 </style>
 </head>
 <body>
