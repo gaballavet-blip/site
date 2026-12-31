@@ -281,7 +281,7 @@
   window.addEventListener('popstate', syncFromHash);
 
   /* ---------- controls ---------- */
-  vClose.addEventListener('click', function () { closeViewer(false); });
+  vImg.addEventListener('click',function(){vImg.classList.toggle('zoomed')});vClose.addEventListener('click', function () { closeViewer(false); });
   vPrev.addEventListener('click', function () { show(state ? state.i - 1 : 0, true); });
   vNext.addEventListener('click', function () { show(state ? state.i + 1 : 0, true); });
 
