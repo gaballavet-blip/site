@@ -189,3 +189,8 @@ footer{margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--lin
   .groups{grid-template-columns:1fr 1fr}
 }
 @media (min-width:860px){ .grid{grid-template-columns:repeat(3,1fr);gap:16px} }
+
+.bar-back{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.18);color:#fff;margin-inline-end:8px;flex:0 0 auto;text-decoration:none}
+.bar-back:hover{background:rgba(255,255,255,.32)}
+.bar-back svg{width:18px;height:18px}
+@media(max-width:640px){.bar-back{width:36px;height:36px}}
