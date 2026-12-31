@@ -71,7 +71,7 @@
         ['et-24', 'الختام والشكر']
       ]
     }
-    ,{slug:'inflammation',name:'Chapter 03 - Inflammation',sub:'General Pathology',desc:'مجموعة صور الالتهاب كعرض تقديمي',cover:['../assets/ch03/01.webp','../assets/ch03/02.webp','../assets/ch03/03.webp'],items:[['../assets/ch03/01.webp','Inflammation 1'],['../assets/ch03/02.webp','Inflammation 2'],['../assets/ch03/03.webp','Inflammation 3'],['../assets/ch03/04.webp','Inflammation 4'],['../assets/ch03/05.webp','Inflammation 5'],['../assets/ch03/06.webp','Inflammation 6'],['../assets/ch03/07.webp','Inflammation 7'],['../assets/ch03/08.webp','Inflammation 8']]}
+    ,{slug:'inflammation',name:'Chapter 03 - Inflammation',sub:'General Pathology',desc:'مجموعة صور الالتهاب كعرض تقديمي',cover:['../assets/ch03/01.jpg','../assets/ch03/02.jpg','../assets/ch03/03.jpg'],items:[['../assets/ch03/01.jpg','Inflammation 1'],['../assets/ch03/02.jpg','Inflammation 2'],['../assets/ch03/03.jpg','Inflammation 3'],['../assets/ch03/04.jpg','Inflammation 4'],['../assets/ch03/05.jpg','Inflammation 5'],['../assets/ch03/06.jpg','Inflammation 6'],['../assets/ch03/07.jpg','Inflammation 7'],['../assets/ch03/08.jpg','Inflammation 8']]}
   ];
 
   var bySlug = {};
