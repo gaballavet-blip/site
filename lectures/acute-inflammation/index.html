@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#24414c">
+<title>الالتهاب الحاد — محاضرة الباثولوجيا العامة | د. محمد محمود سالم</title>
+<meta name="description" content="محاضرة الالتهاب الحاد (Acute inflammation) لمقرر الباثولوجيا العامة PAT-313، تُقرأ على الموبايل شريحة واحدة في كل شاشة.">
+<style>
+@font-face{
+  font-family:'Source Sans 3';
+  src:url(fonts/source-sans-3-400-latin.woff2) format('woff2');
+  font-weight:200 900; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Barlow Semi Condensed';
+  src:url(fonts/barlow-500-latin.woff2) format('woff2');
+  font-weight:500; font-style:normal; font-display:swap;
+}
+@font-face{
+  font-family:'Barlow Semi Condensed';
+  src:url(fonts/barlow-600-latin.woff2) format('woff2');
+  font-weight:600; font-style:normal; font-display:swap;
+}
+:root{
+  --ink:#33302e;
+  --ink-soft:#5d5a57;
+  --teal:#24414c;
+  --teal-soft:#3c6474;
+  --accent:#9e3e35;
+  --paper:#fbfaf7;
+  --card:#ffffff;
+  --line:#e3ded6;
+  --bar:56px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:'Source Sans 3',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  font-size:17px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overscroll-behavior:none;
+}
+button{font:inherit;color:inherit}
+
+#bar{
+  position:fixed; top:0; right:0; left:0; height:var(--bar); z-index:40;
+  display:flex; align-items:center; gap:6px; padding:0 6px;
+  background:rgba(251,250,247,.94); backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar-btn{
+  width:44px; height:44px; flex:none; display:flex; align-items:center; justify-content:center;
+  border:0; background:none; color:var(--teal); border-radius:10px; cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.bar-btn:active{background:#eae6de}
+#bartitle{flex:1; display:flex; flex-direction:column; line-height:1.05; min-width:0; text-align:right}
+.bar-kicker{
+  font-family:'Barlow Semi Condensed',sans-serif;
+  font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); font-weight:600;
+}
+.bar-name{
+  font-family:'Barlow Semi Condensed',sans-serif;
+  font-size:17px; font-weight:600; letter-spacing:.01em; color:var(--teal);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+
+#progress{position:fixed; top:var(--bar); right:0; left:0; height:2px; background:#ece8e1; z-index:39}
+#progress i{display:block; height:100%; width:0; background:var(--accent); transition:width .18s ease}
+
+#stage{
+  position:fixed; top:var(--bar); right:0; bottom:0; left:0;
+  display:flex; align-items:center; justify-content:center;
+  padding:14px 14px 54px;
+  direction:ltr;
+}
+#viewport{
+  width:100%; height:100%;
+  display:flex; align-items:center; justify-content:center;
+  overflow:hidden;
+  touch-action:none;
+  outline:none;
+}
+#slide{
+  max-width:100%; max-height:100%;
+  width:auto; height:auto;
+  display:block;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:10px;
+  box-shadow:0 2px 14px rgba(36,65,76,.10);
+  user-select:none; -webkit-user-select:none; -webkit-user-drag:none;
+  cursor:zoom-in;
+}
+body.zoomed #viewport{
+  display:block; overflow:auto; touch-action:pan-x pan-y;
+  -webkit-overflow-scrolling:touch;
+}
+body.zoomed #slide{
+  max-width:none; max-height:none; width:200%;
+  border-radius:0; border:0; box-shadow:none; cursor:zoom-out;
+}
+body.zoomed .nav{display:none}
+
+.nav{
+  position:absolute; top:50%; transform:translateY(-50%);
+  width:40px; height:56px; display:flex; align-items:center; justify-content:center;
+  border:1px solid var(--line); background:rgba(255,255,255,.82); color:var(--teal-soft);
+  border-radius:10px; cursor:pointer; z-index:20; -webkit-tap-highlight-color:transparent;
+}
+.nav:active{background:#eef2f5}
+.nav-prev{left:4px}
+.nav-next{right:4px}
+.nav[disabled]{opacity:.28}
+@media (max-width:760px){
+  .nav{display:none}
+  #stage{padding:10px 10px 50px}
+}
+
+#count{
+  position:absolute; bottom:12px; left:50%; transform:translateX(-50%);
+  font-family:'Barlow Semi Condensed',sans-serif; font-size:14px; font-weight:600;
+  letter-spacing:.04em; color:var(--teal);
+  background:rgba(255,255,255,.9); border:1px solid var(--line);
+  border-radius:20px; padding:3px 12px; direction:ltr; z-index:20;
+  font-variant-numeric:tabular-nums;
+}
+#hint{
+  position:absolute; bottom:52px; right:12px; left:12px;
+  display:flex; justify-content:center; pointer-events:none; z-index:19;
+  transition:opacity .5s ease;
+}
+#hint span{
+  font-size:13px; color:var(--ink-soft);
+  background:rgba(255,255,255,.92); border:1px solid var(--line);
+  border-radius:20px; padding:4px 12px;
+}
+#hint.gone{opacity:0}
+</style>
+</head>
+<body>
+
+<header id="bar">
+  <a id="back" class="bar-btn" href="../../students.html" aria-label="رجوع لصفحة الطلبة">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <div id="bartitle">
+    <span class="bar-kicker">PAT-313 · محاضرة</span>
+    <span class="bar-name">الالتهاب الحاد</span>
+  </div>
+  <button id="zoombtn" class="bar-btn" aria-label="تكبير الشريحة" aria-pressed="false">
+    <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L20 20M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</header>
+
+<div id="progress"><i></i></div>
+
+<main id="stage">
+  <div id="viewport" tabindex="0">
+    <img id="slide" alt="شريحة 1 من 37" draggable="false">
+  </div>
+  <button id="prev" class="nav nav-prev" aria-label="الشريحة السابقة">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button id="next" class="nav nav-next" aria-label="الشريحة التالية">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <div id="count"><span id="cur">1</span> / <span id="total">37</span></div>
+  <div id="hint"><span>اسحب لليسار للشريحة التالية · اضغط على الشريحة للتكبير</span></div>
+</main>
+
+<script>
+(function(){
+  var TOTAL = 37;
+  var img = document.getElementById('slide');
+  var vp = document.getElementById('viewport');
+  var cur = document.getElementById('cur');
+  var totalEl = document.getElementById('total');
+  var bar = document.querySelector('#progress i');
+  var prevBtn = document.getElementById('prev');
+  var nextBtn = document.getElementById('next');
+  var zoomBtn = document.getElementById('zoombtn');
+  var hint = document.getElementById('hint');
+
+  var idx = 1;
+  var zoomed = false;
+
+  function src(n){ return 'slides/s-' + (n < 10 ? '0' + n : n) + '.jpg'; }
+
+  function preload(n){
+    if (n < 1 || n > TOTAL) return;
+    var im = new Image();
+    im.src = src(n);
+  }
+
+  function draw(){
+    img.src = src(idx);
+    img.alt = 'شريحة ' + idx + ' من ' + TOTAL;
+    cur.textContent = idx;
+    bar.style.width = (idx / TOTAL * 100) + '%';
+    prevBtn.disabled = idx <= 1;
+    nextBtn.disabled = idx >= TOTAL;
+    preload(idx + 1);
+    preload(idx - 1);
+    if (history.replaceState) history.replaceState(null, '', '#' + idx);
+  }
+
+  function go(n){
+    n = Math.max(1, Math.min(TOTAL, n));
+    if (n === idx) return;
+    idx = n;
+    if (zoomed) setZoom(false);
+    draw();
+    hideHint();
+  }
+
+  function setZoom(v){
+    if (v === zoomed) return;
+    zoomed = v;
+    document.body.classList.toggle('zoomed', v);
+    zoomBtn.setAttribute('aria-pressed', v ? 'true' : 'false');
+    if (v) {
+      requestAnimationFrame(function(){
+        vp.scrollLeft = Math.max(0, (img.clientWidth - vp.clientWidth) / 2);
+        vp.scrollTop = Math.max(0, (img.clientHeight - vp.clientHeight) / 2);
+      });
+      hideHint();
+    } else {
+      vp.scrollLeft = 0;
+      vp.scrollTop = 0;
+    }
+  }
+
+  var hintGone = false;
+  function hideHint(){
+    if (hintGone) return;
+    hintGone = true;
+    hint.classList.add('gone');
+    setTimeout(function(){ hint.style.display = 'none'; }, 600);
+  }
+
+  prevBtn.addEventListener('click', function(e){ e.stopPropagation(); go(idx - 1); });
+  nextBtn.addEventListener('click', function(e){ e.stopPropagation(); go(idx + 1); });
+  zoomBtn.addEventListener('click', function(){ setZoom(!zoomed); });
+
+  var sx = 0, sy = 0, t0 = 0, moved = false, tracking = false;
+
+  vp.addEventListener('pointerdown', function(e){
+    if (e.button && e.button !== 0) return;
+    tracking = true; moved = false;
+    sx = e.clientX; sy = e.clientY; t0 = Date.now();
+    if (!zoomed) { try { vp.setPointerCapture(e.pointerId); } catch(err){} }
+  });
+
+  vp.addEventListener('pointermove', function(e){
+    if (!tracking) return;
+    if (Math.abs(e.clientX - sx) > 8 || Math.abs(e.clientY - sy) > 8) moved = true;
+  });
+
+  vp.addEventListener('pointerup', function(e){
+    if (!tracking) return;
+    tracking = false;
+    var dx = e.clientX - sx, dy = e.clientY - sy, dt = Date.now() - t0;
+
+    if (zoomed) {
+      if (!moved && dt < 320) setZoom(false);
+      return;
+    }
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.15 && dt < 900) {
+      if (dx < 0) go(idx + 1); else go(idx - 1);
+      return;
+    }
+    if (!moved && dt < 320) setZoom(true);
+  });
+
+  vp.addEventListener('pointercancel', function(){ tracking = false; });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); go(idx + 1); }
+    else if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(idx - 1); }
+    else if (e.key === 'Home') { e.preventDefault(); go(1); }
+    else if (e.key === 'End') { e.preventDefault(); go(TOTAL); }
+    else if (e.key === 'Escape' && zoomed) { setZoom(false); }
+  });
+
+  var start = parseInt((location.hash || '').replace('#', ''), 10);
+  idx = (start >= 1 && start <= TOTAL) ? start : 1;
+  totalEl.textContent = TOTAL;
+  draw();
+  setTimeout(hideHint, 5000);
+})();
+</script>
+</body>
+</html>
