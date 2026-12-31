@@ -281,7 +281,7 @@
   window.addEventListener('popstate', syncFromHash);
 
   /* ---------- controls ---------- */
-  vImg.addEventListener('click',function(){vImg.classList.toggle('zoomed')});vClose.addEventListener('click', function () { closeViewer(false); });
+  var vZoom=document.getElementById('vZoom');function toggleZoom(){vImg.classList.toggle('zoomed')}vImg.addEventListener('click',toggleZoom);if(vZoom)vZoom.addEventListener('click',toggleZoom);vClose.addEventListener('click', function () { closeViewer(false); });
   vPrev.addEventListener('click', function () { show(state ? state.i - 1 : 0, true); });
   vNext.addEventListener('click', function () { show(state ? state.i + 1 : 0, true); });
 
