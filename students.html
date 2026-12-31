@@ -123,10 +123,10 @@
     <h2>الكتاب المرجعي</h2>
     <p>مرجع الباثولوجي بالاسكتشات: اللوحات المرسومة بأرقامها، الخرائط الذهنية، والملاحظات — فصلًا بفصل، وبيتفتح على الموبايل والكمبيوتر.</p>
     <div class="chips grid">
-      <a class="chip" href="https://gaballavet-blip.github.io/book1/" rel="noopener"><span class="mono">1</span>الفصل الأول · إصابة الخلية</a>
-      <a class="chip" href="https://gaballavet-blip.github.io/book2/" rel="noopener"><span class="mono">2</span>الفصل الثاني · الصبغات والتكلس</a>
-      <a class="chip" href="https://book8.gaballavet.workers.dev/" rel="noopener"><span class="mono">8</span>الفصل الثامن · الجهاز التنفسي</a>
-      <a class="chip" href="https://book9.gaballavet.workers.dev/" rel="noopener"><span class="mono">9</span>الفصل التاسع · الجهاز الهضمي</a>
+      <a class="chip" href="https://gaballavet-blip.github.io/book1/" data-cf="https://gaballavet-book1.pages.dev/" rel="noopener"><span class="mono">1</span>الفصل الأول · إصابة الخلية</a>
+      <a class="chip" href="https://gaballavet-blip.github.io/book2/" data-cf="https://gaballavet-book2.pages.dev/" rel="noopener"><span class="mono">2</span>الفصل الثاني · الصبغات والتكلس</a>
+      <a class="chip" href="https://gaballavet-blip.github.io/book8/" data-cf="https://gaballavet-book8.pages.dev/" rel="noopener"><span class="mono">8</span>الفصل الثامن · الجهاز التنفسي</a>
+      <a class="chip" href="https://gaballavet-blip.github.io/book9/" data-cf="https://gaballavet-book9.pages.dev/" rel="noopener"><span class="mono">9</span>الفصل التاسع · الجهاز الهضمي</a>
     </div>
   </section>
 
@@ -218,5 +218,8 @@
   </footer>
 
 </div>
+<script>
+(function(){var h=location.hostname;if(!/\.pages\.dev$/.test(h))return;document.querySelectorAll('a[data-cf]').forEach(function(a){a.href=a.getAttribute('data-cf');});})();
+</script>
 </body>
 </html>
