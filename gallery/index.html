@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>المعرض — د. محمد محمود سالم</title>
+<meta name="description" content="معرض العروض والمحاضرات: كل مجموعة تفتح كعرض تقديمي، صورة في كل شاشة.">
+<meta name="theme-color" content="#0e7c6b">
+<link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="bar-name" href="../index.html">د. محمد محمود سالم</a>
+    <a class="bar-cta" href="../index.html#contact">تواصل</a>
+  </div>
+</header>
+
+<section class="band">
+  <div class="band-in">
+    <p class="kicker">Gallery</p>
+    <h1>المعرض</h1>
+    <p>مجموعات من العروض والمحاضرات، كل مجموعة تُفتح كعرض تقديمي: صورة واحدة في كل شاشة، مع سطر يشرحها. لا تحميل ولا برامج.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="cards" id="cards"></div>
+  <p class="note">نموذج تجريبي على مجموعتين من مكتبة العروض.</p>
+</main>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="عارض العرض" hidden>
+  <div class="v-top">
+    <button class="v-btn" id="vClose" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <span class="v-title" id="vTitle"></span>
+    <span class="v-count" id="vCount"></span>
+  </div>
+
+  <div class="v-stage" id="vStage">
+    <button class="v-nav prev" id="vPrev" type="button" aria-label="السابق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <div class="v-frame"><img class="v-img" id="vImg" alt=""></div>
+    <button class="v-nav next" id="vNext" type="button" aria-label="التالي">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+    </button>
+    <p class="v-label" id="vLabel"><span class="d"></span><span id="vLabelText"></span></p>
+    <div class="v-dots" id="vDots"></div>
+    <p class="v-hint" id="vHint">اسحب لليسار للصورة التالية</p>
+  </div>
+</div>
+
+<script src="gallery.js"></script>
+</body>
+</html>
