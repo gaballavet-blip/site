@@ -6371,5 +6371,5 @@ document.querySelectorAll('.more').forEach(function (btn) {
 });
 </script>
 <noscript><style>.vcard.extra{display:block}</style><style>.more{display:none}</style></noscript>
-</body>
+<script>let i=document.createElement('input');i.placeholder='ابحث في الفيديوهات...';i.style.cssText='width:90%;margin:16px;padding:12px';document.body.prepend(i);i.oninput=()=>{let v=i.value.toLowerCase();document.querySelectorAll('.vcard').forEach(c=>c.style.display=c.textContent.toLowerCase().includes(v)?'':'none')}</script></body>
 </html>
