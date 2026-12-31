@@ -71,6 +71,15 @@
         ['et-24', 'الختام والشكر']
       ]
     }
+    ,{slug:'ch01',name:'Chapter 01 - Cell injury',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch01.webp'],items:[['../assets/chapters/ch01.webp','Chapter 01 - Cell injury']]},
+{slug:'ch02',name:'Chapter 02 - Pigments and calcification',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch02.webp'],items:[['../assets/chapters/ch02.webp','Chapter 02 - Pigments and calcification']]},
+{slug:'ch03',name:'Chapter 03 - Inflammation',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch03.webp'],items:[['../assets/chapters/ch03.webp','Chapter 03 - Inflammation']]},
+{slug:'ch04',name:'Chapter 04 - Healing and repair',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch04.webp'],items:[['../assets/chapters/ch04.webp','Chapter 04 - Healing and repair']]},
+{slug:'ch05',name:'Chapter 05 - Circulatory disturbances',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch05.webp'],items:[['../assets/chapters/ch05.webp','Chapter 05 - Circulatory disturbances']]},
+{slug:'ch06',name:'Chapter 06 - Growth and neoplasia',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch06.webp'],items:[['../assets/chapters/ch06.webp','Chapter 06 - Growth and neoplasia']]},
+{slug:'ch07',name:'Chapter 07 - Post-mortem changes',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch07.webp'],items:[['../assets/chapters/ch07.webp','Chapter 07 - Post-mortem changes']]},
+{slug:'ch08',name:'Chapter 08 - Granulomatous diseases and immunity',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch08.webp'],items:[['../assets/chapters/ch08.webp','Chapter 08 - Granulomatous diseases and immunity']]},
+{slug:'ch10',name:'Chapter 10 - Liver, Gall Bladder and Pancreas',sub:'صور المرجع المولدة',desc:'مجموعة صور الفصل كعرض تقديمي',cover:['../assets/chapters/ch10.webp'],items:[['../assets/chapters/ch10.webp','Chapter 10 - Liver, Gall Bladder and Pancreas']]}
   ];
 
   var bySlug = {};
@@ -95,8 +104,8 @@
   var lastFocus = null;
 
   /* ---------- index ---------- */
-  function imgPath(code) { return 'img/' + code + '.jpg'; }
-  function thumbPath(code) { return 'img/t/' + code + '.jpg'; }
+  function imgPath(code) { return code.indexOf('/')>=0 ? code : 'img/' + code + '.jpg'; }
+  function thumbPath(code) { return code.indexOf('/')>=0 ? code : 'img/t/' + code + '.jpg'; }
 
   GROUPS.forEach(function (g) {
     var a = document.createElement('a');
