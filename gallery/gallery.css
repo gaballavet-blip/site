@@ -86,7 +86,7 @@ p{margin:0 0 10px}
  background:var(--teal);color:#fff;box-shadow:0 2px 12px rgba(10,92,80,.18);
 }
 .v-title{flex:1 1 auto;font-size:.9rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.v-count{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.06em;opacity:.9;direction:ltr;unicode-bidi:isolate}
+.v-count{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.04em;opacity:.92}
 .v-btn{
  width:36px;height:36px;flex:0 0 auto;display:grid;place-items:center;border:0;border-radius:999px;
  background:rgba(255,255,255,.16);cursor:pointer;

@@ -160,7 +160,7 @@
     var it = g.items[i];
 
     vTitle.textContent = g.name;
-    vCount.textContent = ar(i + 1) + ' / ' + ar(g.items.length);
+    vCount.textContent = ar(i + 1) + ' من ' + ar(g.items.length);
     vLabel.textContent = it[1];
     vImg.alt = it[1];
 
