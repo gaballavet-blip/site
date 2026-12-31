@@ -143,3 +143,6 @@ p{margin:0 0 10px}
  html{scroll-behavior:auto}
  .card{transition:none}
 }
+.v-img{cursor:zoom-in}
+.v-img.zoomed{cursor:zoom-out;width:auto;max-width:none;max-height:none;transform:scale(2);transform-origin:center}
+.v-stage{overflow:auto}
