@@ -4,56 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الصفحة غير موجودة — د. محمد محمود سالم</title>
+<meta name="theme-color" content="#0e7c6b">
 <meta name="robots" content="noindex">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-  :root{
-    --bg:#f7f7f5;
-    --card:#ffffff;
-    --ink:#1c1c1c;
-    --muted:#5f6469;
-    --line:#e2e2df;
-    --accent:#0f5c4d;
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--ink);
-    font-family:"Segoe UI","Tahoma",Arial,sans-serif;
-    line-height:1.8;
-    font-size:17px;
-  }
-  .wrap{max-width:760px;margin:0 auto;padding:48px 18px}
-  h1{margin:0 0 8px;font-size:1.5rem;line-height:1.4}
-  p{margin:0 0 10px;color:var(--muted)}
-  .card{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-radius:10px;
-    padding:20px 18px;
-  }
-  a{
-    display:inline-block;
-    margin-top:14px;
-    margin-inline-end:8px;
-    color:var(--accent);
-    text-decoration:none;
-    border:1px solid var(--line);
-    background:var(--card);
-    border-radius:8px;
-    padding:8px 14px;
-  }
-  a:hover{background:#eef4f2}
+  .nf{max-width:520px;margin:0 auto;padding:var(--s6) 20px}
+  .nf .card{padding:var(--s4);text-align:center}
+  .nf .num{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:3.4rem;line-height:1;letter-spacing:.04em;color:var(--teal);margin:0 0 var(--s2)}
+  .nf h1{margin:0 0 var(--s2);font-size:1.35rem}
+  .nf p{color:#5f574f;font-size:.93rem;margin:0 0 var(--s3)}
+  .nf .btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+  .nf .btns a{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;font-size:.85rem;border:1px solid var(--line);color:var(--teal-deep);background:var(--card)}
+  .nf .btns a.primary{background:var(--teal);color:#fff;border-color:var(--teal);box-shadow:0 6px 16px rgba(10,92,80,.2)}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="bar"><div class="bar-in"><a class="bar-name" href="/">د. محمد محمود سالم</a><a class="bar-cta" href="/">الرئيسية</a></div></div>
+<div class="nf">
   <div class="card">
+    <p class="num">404</p>
     <h1>الصفحة غير موجودة</h1>
     <p>الرابط اللي فتحته مش موجود على الموقع، أو اتشال.</p>
-    <a href="/">الصفحة الرئيسية</a>
-    <a href="/students.html">صفحة الطلبة</a>
+    <div class="btns">
+      <a class="primary" href="/">الصفحة الرئيسية</a>
+      <a href="/students.html">صفحة الطلبة</a>
+      <a href="/videos.html">الفيديوهات</a>
+    </div>
   </div>
 </div>
 </body>
