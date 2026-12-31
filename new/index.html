@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>د. محمد محمود سالم — أستاذ مساعد الباثولوجيا</title>
+<meta name="description" content="الصفحة الشخصية للدكتور محمد محمود سالم، أستاذ مساعد الباثولوجيا بكلية الطب البيطري جامعة بنها.">
+<meta name="theme-color" content="#fbfaf7">
+<meta property="og:title" content="د. محمد محمود سالم — أستاذ مساعد الباثولوجيا">
+<meta property="og:description" content="باحث في باثولوجيا الكلى والذكاء الاصطناعي — كلية الطب البيطري، جامعة بنها.">
+<meta property="og:type" content="profile">
+<link rel="preload" href="fonts/plex-400-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tajawal-700-ar.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'IBM Plex Sans Arabic';src:url(fonts/plex-400-ar.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'IBM Plex Sans Arabic';src:url(fonts/plex-400-latin.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'IBM Plex Sans Arabic';src:url(fonts/plex-500-ar.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'IBM Plex Sans Arabic';src:url(fonts/plex-500-latin.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Tajawal';src:url(fonts/tajawal-700-ar.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-600-latin.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+
+:root{
+  --ink:#33302e; --ink-soft:#5d5a57; --teal:#24414c; --teal-soft:#3c6474;
+  --accent:#9e3e35; --paper:#fbfaf7; --card:#ffffff; --line:#e3ded6; --line-soft:#ece8e1;
+  --tint:#eef2f5; --sand:#f0efe9; --sand-ink:#7a6f52;
+  --r-lg:16px; --r-md:12px; --r-sm:9px;
+  --s1:6px; --s2:10px; --s3:16px; --s4:24px; --s5:34px; --s6:48px;
+  --bar:56px; --wrap:700px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',-apple-system,BlinkMacSystemFont,'Segoe UI',Tahoma,sans-serif;
+  font-size:16.5px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  padding-top:var(--bar);
+}
+h1,h2,h3,.label,.stat b,.bar-name,.bar-cta{font-family:'Tajawal',-apple-system,BlinkMacSystemFont,'Segoe UI',Tahoma,sans-serif;font-weight:700}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- top bar ---------- */
+.bar{
+  position:fixed;top:0;left:0;right:0;height:var(--bar);z-index:50;
+  background:rgba(251,250,247,.92);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line-soft);
+}
+.bar-in{max-width:var(--wrap);height:100%;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:var(--s2)}
+.bar-name{font-size:1rem;line-height:1;color:var(--ink)}
+.bar-cta{
+  display:inline-flex;align-items:center;height:34px;padding:0 16px;
+  background:var(--teal);color:#fff;border-radius:999px;font-size:.85rem;line-height:1;
+}
+.bar-cta:active{background:var(--teal-soft)}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px var(--s6)}
+
+/* ---------- hero ---------- */
+.hero{text-align:center;padding-top:var(--s5)}
+.avatar{
+  display:block;width:104px;height:104px;margin:0 auto var(--s3);
+  border-radius:50%;object-fit:cover;object-position:center 22%;
+  border:4px solid #fff;
+  box-shadow:0 0 0 1px rgba(36,65,76,.22),0 10px 26px rgba(36,65,76,.10);
+}
+.hero h1{margin:0 0 var(--s1);font-size:clamp(1.8rem,7.6vw,2.45rem);line-height:1.25;letter-spacing:0}
+.tagline{margin:0 0 var(--s2);font-size:1rem;font-weight:500;color:var(--teal-soft);line-height:1.6}
+.role{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.7}
+.role .dot{color:var(--line);padding:0 6px}
+.latin{
+  margin:var(--s3) 0 0;font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;
+  font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
+  direction:ltr;unicode-bidi:isolate;
+}
+
+/* ---------- numbers ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2);margin-top:var(--s4)}
+.stat{
+  background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r-md);
+  padding:12px 6px;text-align:center;
+}
+.stat b{display:block;font-size:1.3rem;line-height:1.15;color:var(--teal)}
+.stat span{display:block;margin-top:3px;font-size:.7rem;line-height:1.4;color:var(--ink-soft)}
+.caption{margin:var(--s2) 0 0;font-size:.68rem;color:#8b8781;text-align:center;line-height:1.6}
+
+/* ---------- section label ---------- */
+section{margin-top:var(--s5)}
+.label{display:flex;align-items:center;gap:10px;margin:0 0 var(--s3);font-size:.82rem;color:var(--teal-soft);line-height:1}
+.label::after{content:"";flex:1;height:1px;background:var(--line-soft)}
+
+/* ---------- bio ---------- */
+.bio p{
+  margin:0;direction:ltr;text-align:left;unicode-bidi:isolate;
+  font-size:.95rem;line-height:1.95;color:var(--ink-soft);
+}
+.bio.is-clamped p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more-row{direction:ltr;text-align:left}
+.more{
+  display:inline-flex;align-items:center;gap:5px;margin-top:var(--s2);padding:2px 0;
+  background:none;border:0;cursor:pointer;color:var(--teal);font-size:.82rem;font-weight:500;
+}
+.more[hidden]{display:none}
+.more svg{width:13px;height:13px;transition:transform .2s}
+.more[aria-expanded="true"] svg{transform:rotate(180deg)}
+
+/* ---------- branches ---------- */
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:var(--s2)}
+.branch{
+  display:flex;flex-direction:column;gap:var(--s2);
+  background:var(--card);border:1px solid var(--line-soft);border-radius:var(--r-lg);
+  padding:var(--s3);color:inherit;min-height:118px;
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+a.branch:hover{border-color:#cfdadc;box-shadow:0 6px 18px rgba(36,65,76,.07)}
+a.branch:active{transform:translateY(1px)}
+.branch .top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.branch .ico{width:34px;height:34px;border-radius:var(--r-sm);display:grid;place-items:center;background:var(--tint);color:var(--teal);flex:0 0 auto}
+.branch .ico svg{width:19px;height:19px}
+.branch.soon .ico{background:var(--sand);color:var(--sand-ink)}
+.branch h3{margin:0;font-size:.97rem;line-height:1.35}
+.branch p{margin:3px 0 0;font-size:.76rem;line-height:1.45;color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pill{
+  font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:500;font-size:.62rem;line-height:1;
+  padding:4px 8px;border-radius:999px;background:rgba(158,62,53,.08);color:var(--accent);
+  white-space:nowrap;
+}
+
+/* ---------- chips ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips.grid{display:grid;grid-template-columns:repeat(2,max-content);justify-content:space-between;gap:8px}
+.chip{
+  display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 12px 0 10px;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  font-size:.8rem;line-height:1;color:var(--ink);
+  transition:border-color .18s ease,background .18s ease;
+}
+.chip:hover{border-color:#cfdadc;background:#fdfdfb}
+.mono{
+  width:20px;height:20px;border-radius:6px;display:grid;place-items:center;flex:0 0 auto;
+  font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:.58rem;letter-spacing:.03em;
+  background:var(--tint);color:var(--teal);
+}
+.chip svg{width:16px;height:16px;color:var(--teal-soft);flex:0 0 auto}
+.chip .mail-txt{direction:ltr;unicode-bidi:isolate;font-size:.78rem}
+#contact{scroll-margin-top:calc(var(--bar) + 14px)}
+
+/* ---------- footer ---------- */
+footer{
+  margin-top:var(--s6);padding-top:var(--s3);border-top:1px solid var(--line-soft);
+  text-align:center;font-size:.78rem;color:#8b8781;line-height:1.7;
+}
+
+@media (min-width:640px){
+  .wrap{padding:0 28px var(--s6)}
+  .hero{padding-top:var(--s6)}
+  .avatar{width:132px;height:132px}
+  .stat b{font-size:1.5rem}
+  .chips.grid{grid-template-columns:repeat(3,max-content)}
+  .branch{min-height:132px}
+  .branch h3{font-size:1.02rem}
+  .branch p{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-in">
+    <span class="bar-name">د. محمد محمود سالم</span>
+    <a class="bar-cta" href="#contact">تواصل</a>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="hero">
+    <img class="avatar" src="../profile.jpg" alt="صورة د. محمد محمود سالم" width="104" height="104">
+    <h1>د. محمد محمود سالم</h1>
+    <p class="tagline">باحث في باثولوجيا الكلى والذكاء الاصطناعي</p>
+    <p class="role">أستاذ مساعد الباثولوجيا<span class="dot">·</span>كلية الطب البيطري — جامعة بنها</p>
+    <p class="latin">Mohamed M.S. Gaballa</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><b>53</b><span>ورقة منشورة</span></div>
+    <div class="stat"><b>14</b><span>h-index</span></div>
+    <div class="stat"><b>561</b><span>استشهاد</span></div>
+  </div>
+  <p class="caption">h-index والاستشهادات من Scopus — ديسمبر ٢٠٢٦</p>
+
+  <section class="bio" id="bio">
+    <h2 class="label">نبذة</h2>
+    <p id="bioText">Dr Mohamed M.S. Gaballa is Assistant Professor of Veterinary Pathology at the Faculty of Veterinary Medicine, Benha University, in post since February 2025. He directs the Training and Continuing Veterinary Medical Education Unit and serves as International Relations Coordinator, and he holds a PhD from the University of Potsdam, Germany (2019), followed by postdoctoral research in experimental and translational nephrology at Heidelberg University Mannheim. His work covers diagnostic histopathology and immunohistochemistry, experimental models of chronic kidney disease and cardiovascular injury, and deep-learning approaches to digital pathology. He teaches undergraduate and postgraduate pathology and supervises master's and doctoral students.</p>
+    <div class="more-row"><button class="more" id="bioMore" type="button" aria-expanded="false" aria-controls="bioText" hidden><span>المزيد</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+  </section>
+
+  <section>
+    <h2 class="label">الفروع</h2>
+    <div class="branches">
+
+      <a class="branch" href="../videos.html">
+        <div class="top">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M11 9.4 15 12l-4 2.6z"/></svg></span>
+        </div>
+        <div>
+          <h3>الفيديوهات</h3>
+          <p>محتوى تعليمي قصير من قنوات نسيج</p>
+        </div>
+      </a>
+
+      <a class="branch" href="../students.html">
+        <div class="top">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5V5.5Z"/><path d="M8 7.5h7"/></svg></span>
+        </div>
+        <div>
+          <h3>صفحة الطلبة</h3>
+          <p>المقررات والمحاضرات والمواعيد</p>
+        </div>
+      </a>
+
+      <div class="branch soon">
+        <div class="top">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9.5 12h5M9.5 16h5"/></svg></span>
+          <span class="pill">قريبًا</span>
+        </div>
+        <div>
+          <h3>المجلة</h3>
+          <p>التعريف وإرسال البحوث</p>
+        </div>
+      </div>
+
+      <div class="branch soon">
+        <div class="top">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="11" r="2"/><path d="M5.6 16.2c.7-1.2 1.7-1.9 2.9-1.9s2.2.7 2.9 1.9"/><path d="M14 10.5h4M14 14h4"/></svg></span>
+          <span class="pill">قريبًا</span>
+        </div>
+        <div>
+          <h3>السيرة والأبحاث</h3>
+          <p>المنشورات والأنشطة العلمية</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2 class="label">روابط أكاديمية</h2>
+    <div class="chips grid">
+      <a class="chip" href="https://scholar.google.com/citations?user=0efIoE8AAAAJ" rel="noopener"><span class="mono">GS</span>Google Scholar</a>
+      <a class="chip" href="https://www.scopus.com/authid/detail.uri?authorId=57202088443" rel="noopener"><span class="mono">S</span>Scopus</a>
+      <a class="chip" href="https://orcid.org/0000-0003-2949-430X" rel="noopener"><span class="mono">iD</span>ORCID</a>
+      <a class="chip" href="https://www.researchgate.net/profile/Mohamed_Gaballa4" rel="noopener"><span class="mono">RG</span>ResearchGate</a>
+      <a class="chip" href="https://linkedin.com/in/mohamedgaballah" rel="noopener"><span class="mono">in</span>LinkedIn</a>
+      <a class="chip" href="https://www.bu.edu.eg/staff/mohamedgaballah1" rel="noopener"><span class="mono">BU</span>الصفحة الجامعية</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="label">للتواصل</h2>
+    <div class="chips">
+      <a class="chip" href="mailto:gaballavet@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.6 6.8 8.4 5.9 8.4-5.9"/></svg><span class="mail-txt">gaballavet@gmail.com</span></a>
+      <a class="chip" href="mailto:mohamed.gaballah@fvtm.bu.edu.eg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.6 6.8 8.4 5.9 8.4-5.9"/></svg><span class="mail-txt">mohamed.gaballah@fvtm.bu.edu.eg</span></a>
+    </div>
+  </section>
+
+  <footer>محمد م. س. جاب الله — كلية الطب البيطري، جامعة بنها.</footer>
+
+</div>
+
+<script>
+(function(){
+  var section=document.getElementById('bio'),
+      text=document.getElementById('bioText'),
+      btn=document.getElementById('bioMore');
+  if(!section||!text||!btn) return;
+  section.classList.add('is-clamped');
+  btn.hidden=false;
+  btn.addEventListener('click',function(){
+    var clamped=section.classList.toggle('is-clamped');
+    btn.setAttribute('aria-expanded',clamped?'false':'true');
+    btn.querySelector('span').textContent=clamped?'المزيد':'أقل';
+  });
+})();
+</script>
+</body>
+</html>
