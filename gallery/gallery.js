@@ -71,7 +71,6 @@
         ['et-24', 'الختام والشكر']
       ]
     }
-    ,{slug:'inflammation',name:'Chapter 03 - Inflammation',sub:'صور المرجع المولدة',desc:'علامات الالتهاب، التغيرات الوعائية، هجرة النيوتروفيل، وأنواع الإفراز',cover:['../assets/ch03/01.webp','../assets/ch03/02.webp','../assets/ch03/03.webp'],items:[['../assets/ch03/01.webp','Cardinal signs of acute inflammation'],['../assets/ch03/02.webp','Vascular changes and exudate'],['../assets/ch03/03.webp','Neutrophil migration and phagocytosis'],['../assets/ch03/04.webp','Types of exudate']]}
   ];
 
   var bySlug = {};
