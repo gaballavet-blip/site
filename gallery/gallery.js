@@ -201,6 +201,9 @@
     if (vImg.getAttribute('src') !== src) {
       vImg.style.opacity = '0.4';
       vImg.onload = function () { vImg.style.opacity = '1'; };
+      var mid = src.replace(/^img\//, 'img/m/');
+      vImg.srcset = mid + ' 800w, ' + src + ' 1600w';
+      vImg.sizes = '100vw';
       vImg.src = src;
     }
 
