@@ -289,7 +289,7 @@
   window.addEventListener('popstate', syncFromHash);
 
   /* ---------- controls ---------- */
-  var vZoom=document.getElementById('vZoom');function toggleZoom(){vImg.classList.toggle('zoomed')}vImg.addEventListener('click',toggleZoom);if(vZoom)vZoom.addEventListener('click',toggleZoom);vClose.addEventListener('click', function () { closeViewer(false); });
+  var vZoom=document.getElementById('vZoom');function toggleZoom(){vImg.classList.remove('zoomed');}if(vZoom){vZoom.style.display='none';vZoom.addEventListener('click',function(e){e.preventDefault();});}vClose.addEventListener('click', function () { closeViewer(false); });
   vPrev.addEventListener('click', function () { show(state ? state.i - 1 : 0, true); });
   vNext.addEventListener('click', function () { show(state ? state.i + 1 : 0, true); });
 

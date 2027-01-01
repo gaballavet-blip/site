@@ -186,3 +186,17 @@ p{margin:0 0 10px}
   .viewer .v-nav.prev{right:2px}
   .viewer .v-nav.next{left:2px}
 }
+
+/* ---- always show the whole image (fixed 2027-01-01) ---- */
+.viewer .v-img{
+  width:auto;height:auto;max-width:100%;max-height:100%;
+  object-fit:contain;object-position:center;cursor:default;
+  transform:none!important;
+}
+.viewer .v-img.zoomed{transform:none!important;max-width:none;max-height:none}
+.viewer .v-frame{overflow:visible;min-height:0}
+.viewer .v-stage{overflow:hidden}
+.viewer .v-img{flex:0 1 auto;min-height:0}
+@media (min-width:700px){ .viewer .v-img{max-height:calc(100% - 64px)} }
+@media (max-width:699px){ .viewer .v-img{max-height:calc(100% - 56px);max-width:100%} }
+.viewer #vZoom{display:none}
