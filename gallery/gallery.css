@@ -200,3 +200,23 @@ p{margin:0 0 10px}
 @media (min-width:700px){ .viewer .v-img{max-height:calc(100% - 64px)} }
 @media (max-width:699px){ .viewer .v-img{max-height:calc(100% - 56px);max-width:100%} }
 .viewer #vZoom{display:none}
+
+/* ---- fill the available area, never crop (fixed 2027-01-01, v16) ---- */
+.viewer .v-frame{
+  display:flex;flex-direction:column;align-items:stretch;justify-content:center;
+  gap:8px;min-height:0;overflow:visible;padding:6px 8px 0;
+}
+.viewer .v-img{
+  flex:1 1 auto;min-height:0;height:0;width:100%;max-width:100%;max-height:none;
+  object-fit:contain;object-position:center;margin:0 auto;background:transparent;
+}
+.viewer .v-label,.viewer .v-dots,.viewer .v-hint{flex:0 0 auto}
+@media (min-width:700px){
+  .viewer .v-stage{padding:12px 56px 6px}
+  .viewer .v-frame{padding:0}
+  .viewer .v-img{max-height:none}
+}
+@media (max-width:699px){
+  .viewer .v-stage{padding:2px 0 2px}
+  .viewer .v-frame{padding:4px 6px 0}
+}
