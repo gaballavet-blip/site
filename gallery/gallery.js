@@ -104,8 +104,13 @@
   var lastFocus = null;
 
   /* ---------- index ---------- */
-  function imgPath(code) { return code.indexOf('/')>=0 ? code : 'img/' + code + '.jpg'; }
-  function thumbPath(code) { return code.indexOf('/')>=0 ? code : 'img/t/' + code + '.jpg'; }
+  function toJpg(p) { return p.replace(/\.svg$/, '.jpg'); }
+  function imgPath(code) { return toJpg(code.indexOf('/')>=0 ? code : 'img/' + code + '.jpg'); }
+  function thumbPath(code) { return toJpg(code.indexOf('/')>=0 ? code : 'img/t/' + code + '.jpg'); }
+  function coverPath(code) {
+    var p = toJpg(code.indexOf('/')>=0 ? code : 'img/' + code + '.jpg');
+    return p.replace(/^img\//, 'img/c/');
+  }
 
   GROUPS.forEach(function (g) {
     var a = document.createElement('a');
@@ -117,15 +122,16 @@
     mosaic.className = 'cover';
     var main = document.createElement('img');
     main.className = 'main';
-    main.src = imgPath(g.cover[0]);
+    main.src = coverPath(g.cover[0]);
     main.alt = '';
+    main.loading = 'lazy';
     main.decoding = 'async';
     mosaic.appendChild(main);
     var set = document.createElement('div');
     set.className = 'set';
     g.cover.slice(1).forEach(function (code) {
       var im = document.createElement('img');
-      im.src = thumbPath(code);
+      im.src = coverPath(code);
       im.alt = '';
       im.loading = 'lazy';
       im.decoding = 'async';
