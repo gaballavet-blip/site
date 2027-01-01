@@ -177,6 +177,11 @@ p{margin:0 0 10px}
   .viewer .v-frame{padding-left:0;padding-right:0}
 }
 @media (max-width:699px){
-  .viewer .v-stage{padding:8px 0 4px}
-  .viewer .v-label{font-size:.82rem;padding:0 52px}
+  .viewer .v-stage{padding:4px 0 2px}
+  .viewer .v-frame{padding-left:6px;padding-right:6px;justify-content:center}
+  .viewer .v-img{max-height:100%;width:100%}
+  .viewer .v-label{font-size:.82rem;padding:0 12px}
+  .viewer .v-nav{width:36px;height:36px;background:rgba(18,24,22,.55)}
+  .viewer .v-nav.prev{right:2px}
+  .viewer .v-nav.next{left:2px}
 }
