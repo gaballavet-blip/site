@@ -323,6 +323,14 @@
   });
   vStage.addEventListener('pointercancel', function () { swiping = false; });
 
+
+  /* click on the dark backdrop closes the view (added 2027-01-01) */
+  vStage.addEventListener('click', function (e) {
+    if (!state || moved) return;
+    if (e.target.closest('button') || e.target === vImg || e.target.closest('.v-label') || e.target.closest('.v-dots')) return;
+    closeViewer(false);
+  });
+
   function hideHint() { if (vHint) vHint.classList.add('gone'); }
 
   /* start */
