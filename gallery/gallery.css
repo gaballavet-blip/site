@@ -171,6 +171,7 @@ p{margin:0 0 10px}
 .viewer .v-img{background:transparent;border-radius:8px}
 .viewer .v-frame{padding-left:52px;padding-right:52px}
 @media (min-width:700px){
+  .viewer .v-img{max-height:calc(100% - 42px)}
   .viewer .v-nav{width:46px;height:46px}
   .viewer .v-nav.prev{right:10px}
   .viewer .v-nav.next{left:10px}
