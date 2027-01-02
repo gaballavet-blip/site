@@ -6,6 +6,8 @@
 @font-face{font-family:'Tajawal';src:url(../assets/fonts/tajawal-700-ar.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 @font-face{font-family:'Barlow Semi Condensed';src:url(../assets/fonts/barlow-600-latin.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
 
+.skip{position:absolute;inset-inline-start:8px;top:-48px;z-index:99;background:var(--teal);color:#fff;padding:10px 16px;border-radius:0 0 10px 10px;font-size:.88rem;text-decoration:none;transition:top .15s}
+.skip:focus{top:var(--bar,56px)}
 :root{
  --ink:#241f1b; --ink-soft:#6a625a;
  --teal:#0e7c6b; --teal-deep:#0a5c50; --teal-tint:#e2f3ee; --mint:#cfeae2;
